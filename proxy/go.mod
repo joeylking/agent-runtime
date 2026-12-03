@@ -9,7 +9,7 @@ require (
 	// readers, in mcp/v0.2.1.
 	github.com/joeylking/agent-runtime v0.5.0
 	github.com/joeylking/agent-runtime/mcp v0.2.1
-	github.com/modelcontextprotocol/go-sdk v1.8.0
+	github.com/modelcontextprotocol/go-sdk v1.9.0
 )
 
 require (
