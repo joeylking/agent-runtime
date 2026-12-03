@@ -4,7 +4,7 @@ go 1.26.0
 
 require (
 	github.com/joeylking/agent-runtime v0.5.0
-	github.com/modelcontextprotocol/go-sdk v1.8.0
+	github.com/modelcontextprotocol/go-sdk v1.9.0
 )
 
 require (
